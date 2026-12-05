@@ -1,4 +1,4 @@
-package POO.Boletin03;
+package Bermudito.PooBoletin3;
 
 import java.time.LocalDate;
 import java.util.ArrayList;

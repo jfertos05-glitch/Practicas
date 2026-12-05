@@ -1,4 +1,4 @@
-package POO.Boletin03;
+package Bermudito.PooBoletin3;
 
 public class Carta {
     private String palo;

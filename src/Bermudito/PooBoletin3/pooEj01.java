@@ -1,4 +1,4 @@
-package POO.Boletin03;
+package Bermudito.PooBoletin3;
 
 public class pooEj01 {
     public static void main(String[] args) {
