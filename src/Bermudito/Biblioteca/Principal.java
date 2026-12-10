@@ -1,7 +1,19 @@
 package Bermudito.Biblioteca;
-
-
 import java.util.Scanner;
+
+/*
+ * EXCEPCIONES EN JAVA:
+ *
+ * - throw: lanza una excepción cuando ocurre un error.
+ * - throws: indica que un método puede lanzar una excepción.
+ * - try: contiene el código que queremos ejecutar.
+ * - catch: captura la excepción si se produce un error.
+ * - Exception e: guarda la excepción en una variable llamada e.
+ * - e.getMessage(): obtiene el mensaje del error.
+ *
+ * En nuestro programa, los métodos de Biblioteca lanzan
+ * las excepciones con throw y el main las recoge con try-catch.
+ */
 
 public class Principal {
     public static void main(String[] args) {
