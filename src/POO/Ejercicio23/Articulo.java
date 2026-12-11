@@ -3,15 +3,15 @@ package POO.Ejercicio23;
 public class Articulo {
     private int codigo;
     private String descripcion;
-    private String precioCompra;
-    private String precioVenda;
+    private double precioCompra;
+    private double precioVenta;
     private int stock;
 
-    public Articulo(int codigo, String descripcion, String precioCompra, String precioVenda, int stock) {
+    public Articulo(int codigo, String descripcion, double precioCompra, double precioVenta, int stock) {
         this.codigo = codigo;
         this.descripcion = descripcion;
         this.precioCompra = precioCompra;
-        this.precioVenda = precioVenda;
+        this.precioVenta = precioVenta;
         this.stock = stock;
     }
 
@@ -31,20 +31,20 @@ public class Articulo {
         this.descripcion = descripcion;
     }
 
-    public String getPrecioCompra() {
+    public double getPrecioCompra() {
         return precioCompra;
     }
 
-    public void setPrecioCompra(String precioCompra) {
+    public void setPrecioCompra(double precioCompra) {
         this.precioCompra = precioCompra;
     }
 
-    public String getPrecioVenda() {
-        return precioVenda;
+    public double getPrecioVenta() {
+        return precioVenta;
     }
 
-    public void setPrecioVenda(String precioVenda) {
-        this.precioVenda = precioVenda;
+    public void setPrecioVenta(double precioVenta) {
+        this.precioVenta = precioVenta;
     }
 
     public int getStock() {
@@ -61,7 +61,7 @@ public class Articulo {
                 "codigo=" + codigo +
                 ", descripcion='" + descripcion + '\'' +
                 ", precioCompra='" + precioCompra + '\'' +
-                ", precioVenda='" + precioVenda + '\'' +
+                ", precioVenta='" + precioVenta + '\'' +
                 ", stock=" + stock +
                 '}';
     }
