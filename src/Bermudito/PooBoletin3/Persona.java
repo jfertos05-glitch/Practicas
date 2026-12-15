@@ -22,8 +22,7 @@ public class Persona {
 
     public void enviarMensaje(Mensaje m, Persona p) {
         // Comprobamos m, destinatario (p), asunto, cuerpo y que ambos buzones tengan menos de 5 (< 5)
-        if (m != null && p != null && m.getAsunto() != null && m.getCuerpo() != null
-                && this.mensajeEnviado.size() < 5 && p.mensajeRecibido.size() < 5) {
+        if (m != null && p != null && m.getAsunto() != null && m.getCuerpo() != null && this.mensajeEnviado.size() < 5 && p.mensajeRecibido.size() < 5) {
 
             m.setRemitente(this);
             m.setDestinatario(p); // ¡Faltaba esto!

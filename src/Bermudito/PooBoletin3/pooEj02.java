@@ -15,9 +15,7 @@ public class pooEj02 {
         for (int i = 1; i <= 5; i++) {
             Mensaje m = new Mensaje("Asunto " + i, "Cuerpo del mensaje " + i, ana);
             ana.enviarMensaje(m, luis);
-            System.out.println("Enviado mensaje " + i + " | Fecha: " + m.getFechaEnvio()
-                    + " | De: " + m.getRemitente().getNombre()
-                    + " | Para: " + m.getDestinatario().getNombre());
+            System.out.println("Enviado mensaje " + i + " | Fecha: " + m.getFechaEnvio() + " | De: " + m.getRemitente().getNombre() + " | Para: " + m.getDestinatario().getNombre());
         }
 
         System.out.println("\n--- 3. INTENTANDO ENVIAR EL 6º MENSAJE (DEBE FALLAR) ---");

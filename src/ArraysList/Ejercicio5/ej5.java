@@ -122,8 +122,7 @@ public class ej5 {
                                 String generoBuscar = sc.nextLine();
 
                                 for (Disco d : discos) {
-                                    if (d != null &&
-                                            d.getGenero().equalsIgnoreCase(generoBuscar)) {
+                                    if (d != null && d.getGenero().equalsIgnoreCase(generoBuscar)) {
                                         System.out.println(d);
                                     }
                                 }
@@ -139,9 +138,7 @@ public class ej5 {
                                 int maximo = sc.nextInt();
 
                                 for (Disco d : discos) {
-                                    if (d != null &&
-                                            d.getDuracion() >= minimo &&
-                                            d.getDuracion() <= maximo) {
+                                    if (d != null && d.getDuracion() >= minimo && d.getDuracion() <= maximo) {
                                         System.out.println(d);
                                     }
                                 }
