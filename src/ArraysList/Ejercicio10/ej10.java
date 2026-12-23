@@ -4,9 +4,7 @@ import java.util.Scanner;
 
 public class ej10 {
     public static void main(String[] args) {
-
         Scanner sc = new Scanner(System.in);
-
         HashMap<String, String> diccionario = new HashMap<>();
 
         // Añadimos las palabras y sus traducciones
